@@ -1,4 +1,4 @@
-items=["shoes","clothes","smartphone","smartwatch"]
+items=["shoes","clothes","smartphone","smartwatch, "bluetooth speaker"]
 prices=[]
 
 for item in items: 
