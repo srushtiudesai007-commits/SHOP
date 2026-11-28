@@ -5,7 +5,7 @@ for item in items:
   price=float(input(f"Enter price for {item}: "))
   prices.append(price)
 
-total=sum (price)
+total=sum(prices)
 
 print("\n purchase summary")
 for item , price in zip (items,prices):
